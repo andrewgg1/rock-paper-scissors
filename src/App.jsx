@@ -50,7 +50,7 @@ function App() {
 
   return (
     <>
-    <h1>Rock, Paper, Scissors - Test deployment 2</h1>
+    <h1>Rock, Paper, Scissors - Test deployment 3</h1>
     <h2>
       Wins: {wins}<br/>
       Losses: {losses}<br/>
